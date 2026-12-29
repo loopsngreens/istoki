@@ -1,4 +1,4 @@
-const name='istoki-b7de82cb05dd',files=["70a3eb318150.css","app.webmanifest","e87311dc155b.js","fonts.txt","garden.webp","icon-180.png","icon-192.png","icon-512.png","index.html","lora-cyrillic-500.woff2","lora-latin-500.woff2","manrope-cyrillic-500.woff2","manrope-cyrillic-700.woff2","manrope-latin-500.woff2","manrope-latin-700.woff2","matter.webp","panorama.webp","pond.webp","stream.wav","wide.webp"]
+const name='istoki-9f5d222d1e9e',files=["18556850b6b9.js","70a3eb318150.css","app.webmanifest","fonts.txt","garden.webp","icon-180.png","icon-192.png","icon-512.png","index.html","lora-cyrillic-500.woff2","lora-latin-500.woff2","manrope-cyrillic-500.woff2","manrope-cyrillic-700.woff2","manrope-latin-500.woff2","manrope-latin-700.woff2","matter.webp","panorama.webp","pond.webp","stream.wav","wide.webp"]
 self.oninstall=e=>e.waitUntil(caches.open(name).then(async c=>{
   await c.addAll(files.map(x=>new Request(x,{cache:'reload'})))
 }))
