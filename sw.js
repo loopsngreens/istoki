@@ -1,6 +1,7 @@
-const name='istoki-9f5d222d1e9e',files=["18556850b6b9.js","70a3eb318150.css","app.webmanifest","fonts.txt","garden.webp","icon-180.png","icon-192.png","icon-512.png","index.html","lora-cyrillic-500.woff2","lora-latin-500.woff2","manrope-cyrillic-500.woff2","manrope-cyrillic-700.woff2","manrope-latin-500.woff2","manrope-latin-700.woff2","matter.webp","panorama.webp","pond.webp","stream.wav","wide.webp"]
+const name='istoki-a9dfafb6b45d',files=["97c7de06c233.css","app.webmanifest","b28b00c87129.js","banks.png","fonts.txt","garden.webp","icon-180.png","icon-192.png","icon-512.png","index.html","lora-cyrillic-500.woff2","lora-latin-500.woff2","manrope-cyrillic-500.woff2","manrope-cyrillic-700.woff2","manrope-latin-500.woff2","manrope-latin-700.woff2","matter.webp","panorama.webp","pond.webp","stream.wav","wide.webp"]
 self.oninstall=e=>e.waitUntil(caches.open(name).then(async c=>{
   await c.addAll(files.map(x=>new Request(x,{cache:'reload'})))
+  await self.skipWaiting()
 }))
 self.onactivate=e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('istoki-')&&k!==name).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))
 self.onfetch=e=>{
